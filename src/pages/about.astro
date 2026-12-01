@@ -1,14 +1,38 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+
+const bookLinks = [
+  { label: "예스24", href: "https://www.yes24.com/product/goods/192277220" },
+  {
+    label: "교보문고",
+    href: "https://product.kyobobook.co.kr/detail/S000220295922",
+  },
+  {
+    label: "영풍문고",
+    href: "https://www.ypbooks.co.kr/books/202606196790647143?idKey=872",
+  },
+];
 ---
 
-<BaseLayout title="소개 | ai.dev.blog" description="개발자 소개">
+<BaseLayout
+  title="소개 | ai.dev.blog"
+  description="『바이브 엔지니어링』 저자 제이 킴(Jay Kim) 소개. ML부터 DL, LLM까지 AI 풀스택 개발을 하고 있는 AI 개발자입니다."
+>
   <section class="mx-auto max-w-4xl px-4 py-10">
     <h1 class="text-3xl font-bold">소개</h1>
 
     <div class="prose mt-8">
       <p>
-        ML 부터 DL, LLM까지 AI 풀스택 개발을 하고 있는 AI 개발자
+        <strong>제이 킴(Jay Kim)</strong> — ML부터 DL, LLM까지 AI 풀스택 개발을 하고
+        있는 AI 개발자이자, <a href="/blog/vibe-engineering-preorder">『바이브 엔지니어링』</a>의
+        저자입니다.
+      </p>
+      <p>
+        15년째 소프트웨어 개발자로 일하고 있습니다. 8년 동안 리눅스 애플리케이션을
+        개발하다가, 지금은 7년째 AI 분야를 개발하고 있습니다. AI의 발전이 개발 현장을
+        바꾸는 것을 가까이서 겪으면서, <strong>빠르게 결과를 만들어 내는 것만큼 그 결과를
+        제대로 판단하는 능력이 중요하다</strong>는 것을 현장에서 깨달았습니다. 그 생각을
+        블로그와 책에 담고 있습니다.
       </p>
 
       <h2>기술 스택</h2>
@@ -23,12 +47,82 @@ import BaseLayout from "../layouts/BaseLayout.astro";
       <ul>
         <li>AI 모든 분야</li>
         <li>LLM</li>
+        <li>소프트웨어 엔지니어링, 바이브 엔지니어링</li>
       </ul>
+    </div>
 
+    <h2 class="mt-14 text-2xl font-bold">저서</h2>
+
+    <div
+      class="mt-6 flex flex-col gap-6 rounded-xl border border-border-light p-6 dark:border-border-dark sm:flex-row sm:gap-8"
+    >
+      <a
+        href={bookLinks[0].href}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="shrink-0 self-start"
+      >
+        <img
+          src="/images/book-vibe-engineering-cover.webp"
+          alt="바이브 엔지니어링 책 표지"
+          width="512"
+          height="658"
+          loading="lazy"
+          class="w-40 rounded-lg shadow-md transition-transform hover:scale-[1.02]"
+        />
+      </a>
+
+      <div>
+        <h3 class="text-xl font-bold">바이브 엔지니어링</h3>
+        <p class="mt-1 text-sm text-muted-light dark:text-muted-dark">
+          바이브 코딩을 넘어, AI를 무작정 믿지 않고 제대로 부려먹는 개발자 되는 법
+        </p>
+        <p class="mt-3 text-sm text-muted-light dark:text-muted-dark">
+          제이 킴 지음 · 길벗
+        </p>
+
+        <p class="mt-4 leading-relaxed">
+          AI가 코드를 만들고, 인간이 판단하여 시스템을 완성합니다. AI가 만든 코드를
+          <strong>검증하고, 지휘하고, 그 판단의 기초를 쌓는 법</strong>을 다룹니다.
+          1부 속도의 함정, 2부 지휘의 기술, 3부 생존의 조건까지 전 12장으로 구성되어
+          있으며, 각 장은 실제 개발 현장의 에피소드로 시작하고 바로 써볼 수 있는
+          프롬프트 예시로 끝납니다.
+        </p>
+
+        <div class="mt-5 flex flex-wrap items-center gap-2">
+          {
+            bookLinks.map((link) => (
+              <a
+                href={link.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center rounded-lg border border-border-light px-3 py-1.5 text-sm font-medium transition-colors hover:bg-gray-50 dark:border-border-dark dark:hover:bg-gray-800"
+              >
+                {link.label}
+              </a>
+            ))
+          }
+          <a
+            href="/blog/understanding-and-vibe-engineering"
+            class="inline-flex items-center rounded-lg bg-primary-600 px-3 py-1.5 text-sm font-medium text-white transition-colors hover:bg-primary-700"
+          >
+            책 이야기 읽기
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="prose mt-14">
       <p>
-        이 블로그는 <a href="https://astro.build" target="_blank" rel="noopener noreferrer">Astro</a>로
-        만들어졌으며, <a href="https://pages.cloudflare.com" target="_blank" rel="noopener noreferrer">Cloudflare Pages</a>에
-        배포되어 있습니다.
+        이 블로그는 <a
+          href="https://astro.build"
+          target="_blank"
+          rel="noopener noreferrer">Astro</a
+        >로 만들어졌으며, <a
+          href="https://pages.cloudflare.com"
+          target="_blank"
+          rel="noopener noreferrer">Cloudflare Pages</a
+        >에 배포되어 있습니다.
       </p>
     </div>
   </section>

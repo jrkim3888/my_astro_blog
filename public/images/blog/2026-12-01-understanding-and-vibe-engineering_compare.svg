@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">같은 문제를 본 두 개의 글</title>
+  <desc id="desc">영국 개발자 Joshua Barretto의 에세이와 책 바이브 엔지니어링이 같은 문제를 다루지만 서로 다른 처방을 내놓는다는 것을 비교한 도식. 바레토는 AI에게 넘기지 말고 직접 헤매라고 하고, 바이브 엔지니어링은 고쳐 달라는 대신 분석해 달라고 물으라고 한다. 두 글은 결국 지금 이 코드에서 무슨 일이 벌어지는지 설명할 수 있는가라는 같은 질문으로 모인다.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f4f7fc"/>
+    </linearGradient>
+    <marker id="ar" markerWidth="12" markerHeight="12" refX="9" refY="3.5" orient="auto">
+      <path d="M0,0 L0,7 L10.5,3.5 z" fill="#8b97a8"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+
+  <text x="90" y="74" font-family="sans-serif" font-size="34" font-weight="800" fill="#141a24">같은 문제를 본 두 개의 글</text>
+  <text x="90" y="114" font-family="sans-serif" font-size="20" fill="#667085">진단은 거의 같았고, 처방이 갈렸다</text>
+
+  <!-- 왼쪽 카드 -->
+  <rect x="90" y="176" width="640" height="420" rx="18" fill="#ffffff" stroke="#d6dce6" stroke-width="2"/>
+  <rect x="122" y="208" width="268" height="36" rx="18" fill="#eef1f6"/>
+  <text x="140" y="233" font-family="sans-serif" font-size="16" font-weight="700" fill="#5c6a7d">에세이 · 2026.11.28 · 영국</text>
+  <text x="122" y="300" font-family="sans-serif" font-size="27" font-weight="700" fill="#2b3444">무슨 일이 벌어지는지 이해하라</text>
+  <text x="122" y="332" font-family="sans-serif" font-size="15" fill="#8b97a8">Joshua Barretto — A plea to engineers</text>
+  <line x1="122" y1="356" x2="698" y2="356" stroke="#e4e8ef" stroke-width="2"/>
+  <circle cx="130" cy="399" r="4.5" fill="#8b97a8"/>
+  <text x="150" y="405" font-family="sans-serif" font-size="18" fill="#3c4756">예상치 못한 일에 대한 반응이 엔지니어를 가른다</text>
+  <circle cx="130" cy="441" r="4.5" fill="#8b97a8"/>
+  <text x="150" y="447" font-family="sans-serif" font-size="18" fill="#3c4756">신비주의로 미끄러지는 것을 거부하는 능력</text>
+  <circle cx="130" cy="483" r="4.5" fill="#8b97a8"/>
+  <text x="150" y="489" font-family="sans-serif" font-size="18" fill="#3c4756">“클로드한테 넘겨”라는 사이렌의 노래</text>
+  <rect x="122" y="514" width="576" height="56" rx="10" fill="#eef1f6"/>
+  <text x="146" y="549" font-family="sans-serif" font-size="18" font-weight="700" fill="#2b3444">처방 · 넘기지 말고 직접 헤매라</text>
+
+  <!-- 오른쪽 카드 -->
+  <rect x="870" y="176" width="640" height="420" rx="18" fill="#ffffff" stroke="#2f6fed" stroke-width="2.5"/>
+  <rect x="902" y="208" width="252" height="36" rx="18" fill="#eaf1ff"/>
+  <text x="920" y="233" font-family="sans-serif" font-size="16" font-weight="700" fill="#2f6fed">책 · 바이브 엔지니어링</text>
+  <text x="902" y="300" font-family="sans-serif" font-size="27" font-weight="700" fill="#1f4fb5">이해하지 못한 코드는 배포하지 마라</text>
+  <text x="902" y="332" font-family="sans-serif" font-size="15" fill="#8b97a8">생성은 AI가, 검증은 인간이</text>
+  <line x1="902" y1="356" x2="1478" y2="356" stroke="#dbe5f8" stroke-width="2"/>
+  <circle cx="910" cy="399" r="4.5" fill="#2f6fed"/>
+  <text x="930" y="405" font-family="sans-serif" font-size="18" fill="#3c4756">“AI가 만들어 줘서요” — 주니어 용이의 대답</text>
+  <circle cx="910" cy="441" r="4.5" fill="#2f6fed"/>
+  <text x="930" y="447" font-family="sans-serif" font-size="18" fill="#3c4756">바이브는 근거 없는 감이 아닌, 검증 가능한 직관</text>
+  <circle cx="910" cy="483" r="4.5" fill="#2f6fed"/>
+  <text x="930" y="489" font-family="sans-serif" font-size="18" fill="#3c4756">설명 못 하는 코드는 커밋하지 않는다</text>
+  <rect x="902" y="514" width="576" height="56" rx="10" fill="#eaf1ff"/>
+  <text x="926" y="549" font-family="sans-serif" font-size="18" font-weight="700" fill="#1f4fb5">처방 · ‘고쳐 줘’ 대신 ‘분석해 줘’</text>
+
+  <!-- 수렴 화살표 -->
+  <path d="M410,604 L410,648 L790,648 L790,676" fill="none" stroke="#8b97a8" stroke-width="2.5" marker-end="url(#ar)"/>
+  <path d="M1190,604 L1190,648 L790,648" fill="none" stroke="#8b97a8" stroke-width="2.5"/>
+
+  <!-- 공통 질문 -->
+  <rect x="90" y="692" width="1420" height="118" rx="18" fill="#2b3444"/>
+  <text x="800" y="742" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="700" fill="#8fb3f5" letter-spacing="1">두 글이 끝내 같은 자리에서 만나는 질문</text>
+  <text x="800" y="784" text-anchor="middle" font-family="sans-serif" font-size="27" font-weight="700" fill="#ffffff">지금 이 코드에서 무슨 일이 벌어지고 있는지, 당신은 설명할 수 있습니까?</text>
+
+  <text x="90" y="862" font-family="sans-serif" font-size="15" fill="#8b97a8">출처: Joshua Barretto, “The importance of understanding what the fuck is going on” (2026.11.28) 및 『바이브 엔지니어링』</text>
+</svg>

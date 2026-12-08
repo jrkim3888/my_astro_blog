@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="t d">
+  <title id="t">아마존 Ergo와 Kimi K3.1 Pro 벤치마크 비교</title>
+  <desc id="d">아마존이 직접 공개한 수치 기준으로, 아마존 자체 벤치마크인 FMR-Bench 세 종목에서는 Ergo가 모두 앞섰지만 공개 벤치마크에서는 Kimi K3.1 Pro가 대부분 앞섰다.</desc>
+  <rect width="1600" height="900" fill="#ffffff"/>
+  <text x="80" y="68" font-family="sans-serif" font-size="33" font-weight="800" fill="#141a24">아마존이 이긴 벤치마크와 진 벤치마크</text>
+  <text x="80" y="108" font-family="sans-serif" font-size="19" fill="#667085">Ergo vs Kimi K3.1 Pro · 모두 아마존이 모델 카드에 직접 공개한 수치다</text>
+
+  <rect x="80" y="150" width="690" height="700" rx="16" fill="#f7f9fd" stroke="#e1e7f0" stroke-width="2"/>
+  <text x="108" y="196" font-family="sans-serif" font-size="21" font-weight="700" fill="#2b3444">아마존 자체 벤치마크</text>
+  <text x="108" y="222" font-family="sans-serif" font-size="15" fill="#8b97a8">FMR-Bench · 외부에서 재현 불가</text>
+  <rect x="580" y="172" width="162" height="34" rx="17" fill="#e4eeff"/>
+  <text x="661" y="195" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="700" fill="#1f4fb5">3전 3승</text>
+
+  <text x="108" y="330" font-family="sans-serif" font-size="17" font-weight="700" fill="#2b3444">AI SWE (pass@1)</text>
+  <text x="108" y="362" font-family="sans-serif" font-size="13" font-weight="600" fill="#2f6fed">Ergo</text>
+  <rect x="170" y="346" width="222.4" height="19" rx="4" fill="#2f6fed" opacity="1"/>
+  <text x="404.36" y="361" font-family="sans-serif" font-size="16" font-weight="700" fill="#1f4fb5">65.4 ▲</text>
+  <text x="108" y="387" font-family="sans-serif" font-size="13" font-weight="600" fill="#6b7686">Kimi</text>
+  <rect x="170" y="371" width="199.2" height="19" rx="4" fill="#9aa6b6" opacity="0.45"/>
+  <text x="381.24" y="386" font-family="sans-serif" font-size="16" font-weight="400" fill="#8b97a8">58.6</text>
+
+  <text x="108" y="515" font-family="sans-serif" font-size="17" font-weight="700" fill="#2b3444">Ultra Long Horizon (pass@1)</text>
+  <text x="108" y="547" font-family="sans-serif" font-size="13" font-weight="600" fill="#2f6fed">Ergo</text>
+  <rect x="170" y="531" width="69.7" height="19" rx="4" fill="#2f6fed" opacity="1"/>
+  <text x="251.7" y="546" font-family="sans-serif" font-size="16" font-weight="700" fill="#1f4fb5">20.5 ▲</text>
+  <text x="108" y="572" font-family="sans-serif" font-size="13" font-weight="600" fill="#6b7686">Kimi</text>
+  <rect x="170" y="556" width="44.5" height="19" rx="4" fill="#9aa6b6" opacity="0.45"/>
+  <text x="226.54" y="571" font-family="sans-serif" font-size="16" font-weight="400" fill="#8b97a8">13.1</text>
+
+  <text x="108" y="700" font-family="sans-serif" font-size="17" font-weight="700" fill="#2b3444">Code Quality (루브릭)</text>
+  <text x="108" y="732" font-family="sans-serif" font-size="13" font-weight="600" fill="#2f6fed">Ergo</text>
+  <rect x="170" y="716" width="109.1" height="19" rx="4" fill="#2f6fed" opacity="1"/>
+  <text x="291.14" y="731" font-family="sans-serif" font-size="16" font-weight="700" fill="#1f4fb5">32.1 ▲</text>
+  <text x="108" y="757" font-family="sans-serif" font-size="13" font-weight="600" fill="#6b7686">Kimi</text>
+  <rect x="170" y="741" width="95.5" height="19" rx="4" fill="#9aa6b6" opacity="0.45"/>
+  <text x="277.54" y="756" font-family="sans-serif" font-size="16" font-weight="400" fill="#8b97a8">28.1</text>
+
+  <rect x="830" y="150" width="690" height="700" rx="16" fill="#fcfcfd" stroke="#e1e7f0" stroke-width="2"/>
+  <text x="858" y="196" font-family="sans-serif" font-size="21" font-weight="700" fill="#2b3444">공개 벤치마크</text>
+  <text x="858" y="222" font-family="sans-serif" font-size="15" fill="#8b97a8">누구나 돌려볼 수 있는 평가</text>
+  <rect x="1316" y="172" width="176" height="34" rx="17" fill="#f1f3f7"/>
+  <text x="1404" y="195" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="700" fill="#5c6a7d">9전 1승 8패</text>
+
+  <text x="858" y="268" font-family="sans-serif" font-size="17" font-weight="700" fill="#2b3444">DeepSWE (pass@1)</text>
+  <text x="858" y="300" font-family="sans-serif" font-size="13" font-weight="600" fill="#2f6fed">Ergo</text>
+  <rect x="920" y="284" width="252.3" height="19" rx="4" fill="#2f6fed" opacity="0.42"/>
+  <text x="1184.28" y="299" font-family="sans-serif" font-size="16" font-weight="400" fill="#667085">74.2</text>
+  <text x="858" y="325" font-family="sans-serif" font-size="13" font-weight="600" fill="#6b7686">Kimi</text>
+  <rect x="920" y="309" width="264.9" height="19" rx="4" fill="#9aa6b6" opacity="1"/>
+  <text x="1196.8600000000001" y="324" font-family="sans-serif" font-size="16" font-weight="700" fill="#404b5c">77.9 ▲</text>
+
+  <text x="858" y="364" font-family="sans-serif" font-size="17" font-weight="700" fill="#2b3444">FrontierSWE v2</text>
+  <text x="858" y="396" font-family="sans-serif" font-size="13" font-weight="600" fill="#2f6fed">Ergo</text>
+  <rect x="920" y="380" width="107.1" height="19" rx="4" fill="#2f6fed" opacity="1"/>
+  <text x="1039.1" y="395" font-family="sans-serif" font-size="16" font-weight="700" fill="#1f4fb5">31.5 ▲</text>
+  <text x="858" y="421" font-family="sans-serif" font-size="13" font-weight="600" fill="#6b7686">Kimi</text>
+  <rect x="920" y="405" width="99.6" height="19" rx="4" fill="#9aa6b6" opacity="0.45"/>
+  <text x="1031.62" y="420" font-family="sans-serif" font-size="16" font-weight="400" fill="#8b97a8">29.3</text>
+
+  <text x="858" y="460" font-family="sans-serif" font-size="17" font-weight="700" fill="#2b3444">Terminal-Bench 4.0 (pass@1)</text>
+  <text x="858" y="492" font-family="sans-serif" font-size="13" font-weight="600" fill="#2f6fed">Ergo</text>
+  <rect x="920" y="476" width="157.1" height="19" rx="4" fill="#2f6fed" opacity="0.42"/>
+  <text x="1089.08" y="491" font-family="sans-serif" font-size="16" font-weight="400" fill="#667085">46.2</text>
+  <text x="858" y="517" font-family="sans-serif" font-size="13" font-weight="600" fill="#6b7686">Kimi</text>
+  <rect x="920" y="501" width="215.2" height="19" rx="4" fill="#9aa6b6" opacity="1"/>
+  <text x="1147.22" y="516" font-family="sans-serif" font-size="16" font-weight="700" fill="#404b5c">63.3 ▲</text>
+
+  <text x="858" y="556" font-family="sans-serif" font-size="17" font-weight="700" fill="#2b3444">ProgramBench</text>
+  <text x="858" y="588" font-family="sans-serif" font-size="13" font-weight="600" fill="#2f6fed">Ergo</text>
+  <rect x="920" y="572" width="79.9" height="19" rx="4" fill="#2f6fed" opacity="0.42"/>
+  <text x="1011.9" y="587" font-family="sans-serif" font-size="16" font-weight="400" fill="#667085">23.5</text>
+  <text x="858" y="613" font-family="sans-serif" font-size="13" font-weight="600" fill="#6b7686">Kimi</text>
+  <rect x="920" y="597" width="81.9" height="19" rx="4" fill="#9aa6b6" opacity="1"/>
+  <text x="1013.94" y="612" font-family="sans-serif" font-size="16" font-weight="700" fill="#404b5c">24.1 ▲</text>
+
+  <text x="858" y="652" font-family="sans-serif" font-size="17" font-weight="700" fill="#2b3444">Terminal-Bench Science 0.1</text>
+  <text x="858" y="684" font-family="sans-serif" font-size="13" font-weight="600" fill="#2f6fed">Ergo</text>
+  <rect x="920" y="668" width="72.4" height="19" rx="4" fill="#2f6fed" opacity="0.42"/>
+  <text x="1004.42" y="683" font-family="sans-serif" font-size="16" font-weight="400" fill="#667085">21.3</text>
+  <text x="858" y="709" font-family="sans-serif" font-size="13" font-weight="600" fill="#6b7686">Kimi</text>
+  <rect x="920" y="693" width="121.4" height="19" rx="4" fill="#9aa6b6" opacity="1"/>
+  <text x="1053.38" y="708" font-family="sans-serif" font-size="16" font-weight="700" fill="#404b5c">35.7 ▲</text>
+
+  <text x="858" y="748" font-family="sans-serif" font-size="17" font-weight="700" fill="#2b3444">FrontierML</text>
+  <text x="858" y="780" font-family="sans-serif" font-size="13" font-weight="600" fill="#2f6fed">Ergo</text>
+  <rect x="920" y="764" width="83.3" height="19" rx="4" fill="#2f6fed" opacity="0.42"/>
+  <text x="1015.3" y="779" font-family="sans-serif" font-size="16" font-weight="400" fill="#667085">24.5</text>
+  <text x="858" y="805" font-family="sans-serif" font-size="13" font-weight="600" fill="#6b7686">Kimi</text>
+  <rect x="920" y="789" width="100.6" height="19" rx="4" fill="#9aa6b6" opacity="1"/>
+  <text x="1032.6399999999999" y="804" font-family="sans-serif" font-size="16" font-weight="700" fill="#404b5c">29.6 ▲</text>
+
+  <text x="80" y="884" font-family="sans-serif" font-size="14" fill="#8b97a8">출처: Amazon-FMR/Ergo 허깅페이스 모델 카드(2026.12.01). 오른쪽 패널은 공개 벤치마크 9개 중 6개를 추렸다. 나머지 3개(AutomationBench-AA·GDPval-AA·Briefcase-AA)도 Kimi가 앞섰다.</text>
+</svg>

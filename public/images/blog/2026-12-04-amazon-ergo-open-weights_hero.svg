@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="t d">
+  <title id="t">아마존 첫 오픈웨이트 모델 에르고</title>
+  <desc id="d">아마존이 AWS re:Invent에서 첫 오픈웨이트 모델 에르고를 공개했다. 전체 1.1조 파라미터에 활성 550억, 컨텍스트 100만 토큰, 터보 모드 초당 2200 토큰, 100만 토큰당 입력 1달러 출력 3달러다. 아마존이 직접 공개한 수치 기준으로 자체 벤치마크는 3전 3승이지만 공개 벤치마크는 9전 1승 8패다.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#f7f9fd"/>
+      <stop offset="100%" stop-color="#eef2fb"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <circle cx="1230" cy="330" r="340" fill="#2f6fed" opacity="0.035"/>
+  <circle cx="210" cy="700" r="200" fill="#e08a2e" opacity="0.035"/>
+
+  <!-- 왼쪽 -->
+  <rect x="90" y="158" width="398" height="40" rx="20" fill="#eaf1ff"/>
+  <text x="114" y="185" font-family="sans-serif" font-size="17" font-weight="700" fill="#2f6fed" letter-spacing="1.1">AWS re:INVENT · 2026.12.01</text>
+
+  <text x="90" y="288" font-family="sans-serif" font-size="40" font-weight="700" fill="#3c4756">아마존 첫 오픈웨이트 모델</text>
+  <text x="90" y="362" font-family="sans-serif" font-size="58" font-weight="800" fill="#141a24">에르고 Ergo</text>
+
+  <rect x="90" y="400" width="92" height="6" rx="3" fill="#2f6fed"/>
+
+  <text x="90" y="464" font-family="sans-serif" font-size="23" font-weight="600" fill="#2b3444">“평판 있는 미국 기업 중엔 내놓는 곳이 없다”</text>
+  <text x="90" y="504" font-family="sans-serif" font-size="21" fill="#667085">중국산 오픈웨이트의 대체재를 자처했다</text>
+
+  <text x="90" y="566" font-family="sans-serif" font-size="18" fill="#8b97a8">Amazon Frontier Model Research · 트레이니움 전용 설계</text>
+
+  <!-- 오른쪽 스펙 타일 -->
+  <rect x="840" y="170" width="320" height="150" rx="16" fill="#ffffff" stroke="#dde4ef" stroke-width="2"/>
+  <text x="870" y="246" font-family="sans-serif" font-size="40" font-weight="800" fill="#1f4fb5">1.1조</text>
+  <text x="870" y="282" font-family="sans-serif" font-size="16" fill="#667085">전체 파라미터 · 활성 550억</text>
+
+  <rect x="1190" y="170" width="320" height="150" rx="16" fill="#ffffff" stroke="#dde4ef" stroke-width="2"/>
+  <text x="1220" y="246" font-family="sans-serif" font-size="40" font-weight="800" fill="#1f4fb5">100만</text>
+  <text x="1220" y="282" font-family="sans-serif" font-size="16" fill="#667085">토큰 컨텍스트 · 텍스트 전용</text>
+
+  <rect x="840" y="350" width="320" height="150" rx="16" fill="#ffffff" stroke="#dde4ef" stroke-width="2"/>
+  <text x="870" y="426" font-family="sans-serif" font-size="40" font-weight="800" fill="#1f4fb5">2,200</text>
+  <text x="870" y="462" font-family="sans-serif" font-size="16" fill="#667085">토큰/초 · 터보 모드</text>
+
+  <rect x="1190" y="350" width="320" height="150" rx="16" fill="#ffffff" stroke="#dde4ef" stroke-width="2"/>
+  <text x="1220" y="426" font-family="sans-serif" font-size="40" font-weight="800" fill="#1f4fb5">$1 / $3</text>
+  <text x="1220" y="462" font-family="sans-serif" font-size="16" fill="#667085">100만 토큰 입력 / 출력</text>
+
+  <!-- 하단 대비 -->
+  <rect x="90" y="654" width="1420" height="140" rx="18" fill="#2b3444"/>
+  <text x="130" y="702" font-family="sans-serif" font-size="17" font-weight="700" fill="#8fb3f5" letter-spacing="0.6">아마존이 직접 공개한 벤치마크 전적</text>
+  <text x="130" y="752" font-family="sans-serif" font-size="27" font-weight="800" fill="#ffffff">자체 평가 3전 3승</text>
+  <text x="432" y="752" font-family="sans-serif" font-size="27" font-weight="400" fill="#6b7a90">·</text>
+  <text x="470" y="752" font-family="sans-serif" font-size="27" font-weight="800" fill="#f3c178">공개 평가 9전 1승 8패</text>
+  <text x="1470" y="752" text-anchor="end" font-family="sans-serif" font-size="17" fill="#9fb0c9">Kimi K3.1 Pro 대비</text>
+</svg>
